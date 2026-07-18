@@ -1,0 +1,1 @@
+# Hand-wash-detector-project
